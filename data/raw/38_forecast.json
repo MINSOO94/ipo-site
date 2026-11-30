@@ -1,5 +1,33 @@
 [
  {
+  "name": "우리투자스팩1호",
+  "no": "2354",
+  "forecast_date": "2026-11-25",
+  "band": [
+   2000,
+   2000
+  ],
+  "offer_price": 2000,
+  "offer_amount_mil": 13000,
+  "inst_competition": 1150.14,
+  "lockup_pct": null,
+  "underwriter": "우리투자증권"
+ },
+ {
+  "name": "엔키화이트햇",
+  "no": "2343",
+  "forecast_date": "2026-11-20",
+  "band": [
+   13000,
+   16500
+  ],
+  "offer_price": 16500,
+  "offer_amount_mil": 28050,
+  "inst_competition": 933.57,
+  "lockup_pct": 1.78,
+  "underwriter": "신영증권"
+ },
+ {
   "name": "신영스팩12호",
   "no": "2357",
   "forecast_date": "2026-11-19",
@@ -10610,33 +10638,5 @@
   "inst_competition": 24.76,
   "lockup_pct": null,
   "underwriter": "한국투자증권"
- },
- {
-  "name": "코리아센터",
-  "no": "1468",
-  "forecast_date": "2019-11-18",
-  "band": [
-   24000,
-   27200
-  ],
-  "offer_price": 18000,
-  "offer_amount_mil": 61091,
-  "inst_competition": 37.77,
-  "lockup_pct": 6.04,
-  "underwriter": "NH투자증권,신한금융투자,삼성증권"
- },
- {
-  "name": "IBKS스팩11호",
-  "no": "1480",
-  "forecast_date": "2019-11-18",
-  "band": [
-   2000,
-   2000
-  ],
-  "offer_price": 2000,
-  "offer_amount_mil": 9000,
-  "inst_competition": null,
-  "lockup_pct": null,
-  "underwriter": "아이비케이투자증권"
  }
 ]

@@ -2493,17 +2493,17 @@
   "market": "KOSDAQ",
   "filing_date": "2026-10-19",
   "forecast": [
-   "2026-11-30",
-   "2026-12-04"
+   "2027-01-11",
+   "2027-01-15"
   ],
   "subscription": [
-   "2026-12-10",
-   "2026-12-11"
+   "2027-01-21",
+   "2027-01-22"
   ],
-  "payment_date": "2026-12-15",
+  "payment_date": "2027-01-26",
   "offer_price": null,
   "offer_amount_mil": null,
-  "listing_date": "2026-12-22",
+  "listing_date": "2027-02-03",
   "underwriter": "KB증권(주)",
   "kind_id": "20260123000196"
  },

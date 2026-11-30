@@ -173,7 +173,7 @@
   "no": "2354",
   "sub_start": "2026-12-02",
   "sub_end": "2026-12-03",
-  "offer_price": null,
+  "offer_price": 2000,
   "band": [
    2000,
    2000
@@ -186,7 +186,7 @@
   "no": "2343",
   "sub_start": "2026-12-01",
   "sub_end": "2026-12-02",
-  "offer_price": null,
+  "offer_price": 16500,
   "band": [
    13000,
    16500

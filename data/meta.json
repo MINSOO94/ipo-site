@@ -1,18 +1,14 @@
 {
- "updated": "2026-11-28 02:42",
- "today": "2026-11-28",
+ "updated": "2026-12-01 05:32",
+ "today": "2026-12-01",
  "counts": {
-  "review": 44,
+  "review": 46,
   "approved": 4,
-  "offering": 17,
-  "listed": 843,
-  "withdrawn": 183
+  "offering": 16,
+  "listed": 844,
+  "withdrawn": 184
  },
  "monthly": {
-  "2024-12": {
-   "KOSPI": 1,
-   "KOSDAQ": 6
-  },
   "2025-01": {
    "KOSPI": 0,
    "KOSDAQ": 4
@@ -103,7 +99,11 @@
   },
   "2026-11": {
    "KOSPI": 0,
-   "KOSDAQ": 11
+   "KOSDAQ": 12
+  },
+  "2026-12": {
+   "KOSPI": 0,
+   "KOSDAQ": 0
   }
  },
  "quarterly": [
@@ -379,11 +379,11 @@
   },
   {
    "q": "2026Q4",
-   "n": 20,
-   "inst_comp": 792.9,
-   "top_ratio": 0.75,
-   "d1_avg": 0.1419,
-   "d1_med": 0.0614,
+   "n": 21,
+   "inst_comp": 763.4,
+   "top_ratio": 0.714,
+   "d1_avg": 0.1221,
+   "d1_med": -0.1636,
    "m3_win": null,
    "temp": "냉각"
   }
@@ -396,24 +396,6 @@
    "type": "수요예측",
    "start": "2026-11-26",
    "end": "2026-12-02",
-   "method": "general"
-  },
-  {
-   "id": "C01705573",
-   "name": "유캐스트",
-   "market": "KOSDAQ",
-   "type": "상장",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "method": "general"
-  },
-  {
-   "id": "C01077540",
-   "name": "씨아이에스케미칼",
-   "market": "KOSDAQ",
-   "type": "수요예측",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
    "method": "general"
   },
   {
@@ -480,11 +462,11 @@
    "method": "general"
   },
   {
-   "id": "C01077540",
-   "name": "씨아이에스케미칼",
+   "id": "C01795859",
+   "name": "엔키화이트햇",
    "market": "KOSDAQ",
-   "type": "청약",
-   "start": "2026-12-10",
+   "type": "상장",
+   "start": "2026-12-11",
    "end": "2026-12-11",
    "method": "general"
   },
