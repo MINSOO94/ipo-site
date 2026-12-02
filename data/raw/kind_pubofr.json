@@ -570,6 +570,25 @@
   "kind_id": "20250926000682"
  },
  {
+  "name": "데스틴파워",
+  "market": "KOSDAQ",
+  "filing_date": "2026-10-28",
+  "forecast": [
+   "2026-12-02",
+   "2026-12-08"
+  ],
+  "subscription": [
+   "2026-12-11",
+   "2026-12-14"
+  ],
+  "payment_date": "2026-12-16",
+  "offer_price": null,
+  "offer_amount_mil": null,
+  "listing_date": "2026-12-22",
+  "underwriter": "한국투자증권(주)",
+  "kind_id": "20260330000617"
+ },
+ {
   "name": "KB제32호스팩",
   "market": "KOSDAQ",
   "filing_date": "2025-05-26",

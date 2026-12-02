@@ -11160,6 +11160,16 @@
   "kind_id": "20260127000763"
  },
  {
+  "name": "라이드플럭스",
+  "market": "KOSDAQ",
+  "list_type": "신규상장",
+  "apply_date": "2026-08-14",
+  "result_date": "2026-11-30",
+  "result": "심사철회",
+  "underwriter": "주식회사 우리투자증권,한국투자증권(주)",
+  "kind_id": "20260128000118"
+ },
+ {
   "name": "마더스제약",
   "market": "KOSDAQ",
   "list_type": "신규상장",
@@ -11605,9 +11615,19 @@
   "list_type": "신규상장",
   "apply_date": "2026-08-12",
   "result_date": "2026-10-19",
-  "result": "심사승인",
+  "result": "상장승인",
   "underwriter": "신영증권(주)",
   "kind_id": "20260806000110"
+ },
+ {
+  "name": "비엔케이제4호기업인수목적",
+  "market": "KOSDAQ",
+  "list_type": "신규상장",
+  "apply_date": "2026-10-30",
+  "result_date": "2026-12-01",
+  "result": "심사승인",
+  "underwriter": "(주)비엔케이투자증권",
+  "kind_id": "20261022000165"
  },
  {
   "name": "키노톤",
@@ -11638,16 +11658,6 @@
   "result": "청구서접수",
   "underwriter": "한국투자증권(주)",
   "kind_id": "20260729000756"
- },
- {
-  "name": "라이드플럭스",
-  "market": "KOSDAQ",
-  "list_type": "신규상장",
-  "apply_date": "2026-08-14",
-  "result_date": null,
-  "result": "심사철회",
-  "underwriter": "주식회사 우리투자증권,한국투자증권(주)",
-  "kind_id": "20260128000118"
  },
  {
   "name": "비앤비코리아",
@@ -11688,16 +11698,6 @@
   "result": "청구서접수",
   "underwriter": "미래에셋증권 주식회사",
   "kind_id": "20251127000244"
- },
- {
-  "name": "비엔케이제4호기업인수목적",
-  "market": "KOSDAQ",
-  "list_type": "신규상장",
-  "apply_date": "2026-10-30",
-  "result_date": null,
-  "result": "청구서접수",
-  "underwriter": "(주)비엔케이투자증권",
-  "kind_id": "20261022000165"
  },
  {
   "name": "오렌지스퀘어",

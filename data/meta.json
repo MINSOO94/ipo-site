@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01 05:32",
- "today": "2026-12-01",
+ "updated": "2026-12-02 14:00",
+ "today": "2026-12-02",
  "counts": {
-  "review": 46,
-  "approved": 4,
+  "review": 45,
+  "approved": 5,
   "offering": 16,
   "listed": 844,
   "withdrawn": 184
@@ -374,7 +374,7 @@
    "top_ratio": 0.688,
    "d1_avg": 0.4692,
    "d1_med": 0.1527,
-   "m3_win": 0.111,
+   "m3_win": 0.1,
    "temp": "보통"
   },
   {
@@ -405,6 +405,15 @@
    "type": "청약",
    "start": "2026-12-01",
    "end": "2026-12-02",
+   "method": "general"
+  },
+  {
+   "id": "C01135039",
+   "name": "데스틴파워",
+   "market": "KOSDAQ",
+   "type": "수요예측",
+   "start": "2026-12-02",
+   "end": "2026-12-08",
    "method": "general"
   },
   {
@@ -559,12 +568,21 @@
    "start": "2026-12-17",
    "end": "2026-12-18",
    "method": "general"
+  },
+  {
+   "id": "C01135039",
+   "name": "데스틴파워",
+   "market": "KOSDAQ",
+   "type": "상장",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "method": "general"
   }
  ],
  "backtest": {
-  "n": 108,
-  "brier": 0.2325,
-  "acc": 0.648,
-  "base": 0.611
+  "n": 109,
+  "brier": 0.2322,
+  "acc": 0.651,
+  "base": 0.606
  }
 }
