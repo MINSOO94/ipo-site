@@ -13,6 +13,19 @@
   "underwriter": "KB증권"
  },
  {
+  "name": "BNK스팩4호",
+  "no": "2365",
+  "sub_start": "2027-01-11",
+  "sub_end": "2027-01-12",
+  "offer_price": null,
+  "band": [
+   2000,
+   2000
+  ],
+  "sub_competition": null,
+  "underwriter": "BNK투자증권"
+ },
+ {
   "name": "범한메카텍(구.두산메카텍)",
   "no": "2364",
   "sub_start": "2026-12-17",
@@ -178,7 +191,7 @@
    2000,
    2000
   ],
-  "sub_competition": null,
+  "sub_competition": 145.33,
   "underwriter": "우리투자증권"
  },
  {
@@ -191,7 +204,7 @@
    13000,
    16500
   ],
-  "sub_competition": null,
+  "sub_competition": 523.63,
   "underwriter": "신영증권"
  },
  {
@@ -10125,18 +10138,5 @@
   ],
   "sub_competition": 317.62,
   "underwriter": "NH투자증권,키움증권,하나금융투자,한국투자증권"
- },
- {
-  "name": "노터스",
-  "no": "1476",
-  "sub_start": "2019-11-14",
-  "sub_end": "2019-11-15",
-  "offer_price": 20000,
-  "band": [
-   17000,
-   20000
-  ],
-  "sub_competition": 22.31,
-  "underwriter": "대신증권"
  }
 ]

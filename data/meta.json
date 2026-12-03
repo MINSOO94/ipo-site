@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02 14:00",
- "today": "2026-12-02",
+ "updated": "2026-12-03 18:38",
+ "today": "2026-12-03",
  "counts": {
   "review": 45,
-  "approved": 5,
-  "offering": 16,
+  "approved": 4,
+  "offering": 17,
   "listed": 844,
   "withdrawn": 184
  },
@@ -390,24 +390,6 @@
  ],
  "events": [
   {
-   "id": "C01783687",
-   "name": "이노보테라퓨틱스",
-   "market": "KOSDAQ",
-   "type": "수요예측",
-   "start": "2026-11-26",
-   "end": "2026-12-02",
-   "method": "general"
-  },
-  {
-   "id": "C01795859",
-   "name": "엔키화이트햇",
-   "market": "KOSDAQ",
-   "type": "청약",
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "method": "general"
-  },
-  {
    "id": "C01135039",
    "name": "데스틴파워",
    "market": "KOSDAQ",
@@ -426,7 +408,7 @@
    "method": "spac"
   },
   {
-   "id": "Nf3ab9dd3",
+   "id": "0231Y0",
    "name": "신영스팩12호",
    "market": "KOSDAQ",
    "type": "상장",
