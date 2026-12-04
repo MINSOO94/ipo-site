@@ -836,6 +836,25 @@
   "kind_id": "20260806000110"
  },
  {
+  "name": "엔키화이트햇",
+  "market": "KOSDAQ",
+  "filing_date": "2026-10-08",
+  "forecast": [
+   "2026-11-20",
+   "2026-11-26"
+  ],
+  "subscription": [
+   "2026-12-01",
+   "2026-12-02"
+  ],
+  "payment_date": "2026-12-04",
+  "offer_price": 16500,
+  "offer_amount_mil": 28050,
+  "listing_date": "2026-12-11",
+  "underwriter": "신영증권(주)",
+  "kind_id": "20260311000003"
+ },
+ {
   "name": "테라뷰",
   "market": "KOSDAQ",
   "filing_date": "2025-10-14",
@@ -891,6 +910,25 @@
   "listing_date": "2026-08-25",
   "underwriter": "DB증권주식회사",
   "kind_id": "20260123000294"
+ },
+ {
+  "name": "우리투자제1호스팩",
+  "market": "KOSDAQ",
+  "filing_date": "2026-10-26",
+  "forecast": [
+   "2026-11-25",
+   "2026-11-26"
+  ],
+  "subscription": [
+   "2026-12-02",
+   "2026-12-03"
+  ],
+  "payment_date": "2026-12-07",
+  "offer_price": 2000,
+  "offer_amount_mil": 13000,
+  "listing_date": "2026-12-14",
+  "underwriter": "주식회사 우리투자증권",
+  "kind_id": "20260730000119"
  },
  {
   "name": "유캐스트",
@@ -2356,6 +2394,25 @@
   "kind_id": "20250326000483"
  },
  {
+  "name": "피지티",
+  "market": "KOSDAQ",
+  "filing_date": "2026-11-20",
+  "forecast": [
+   "2026-12-08",
+   "2026-12-14"
+  ],
+  "subscription": [
+   "2026-12-17",
+   "2026-12-18"
+  ],
+  "payment_date": "2026-12-22",
+  "offer_price": null,
+  "offer_amount_mil": null,
+  "listing_date": "2026-12-29",
+  "underwriter": "한국투자증권(주)",
+  "kind_id": "20251125000174"
+ },
+ {
   "name": "한패스",
   "market": "KOSDAQ",
   "filing_date": "2026-02-02",
@@ -2394,6 +2451,25 @@
   "kind_id": "20241129000242"
  },
  {
+  "name": "인터엑스",
+  "market": "KOSDAQ",
+  "filing_date": "2026-10-22",
+  "forecast": [
+   "2026-11-30",
+   "2026-12-04"
+  ],
+  "subscription": [
+   "2026-12-09",
+   "2026-12-10"
+  ],
+  "payment_date": "2026-12-14",
+  "offer_price": null,
+  "offer_amount_mil": null,
+  "listing_date": "2026-12-21",
+  "underwriter": "한국투자증권(주)",
+  "kind_id": "20260127000301"
+ },
+ {
   "name": "에이치엘지노믹스",
   "market": "KOSDAQ",
   "filing_date": "2026-06-16",
@@ -2411,25 +2487,6 @@
   "listing_date": "2026-07-24",
   "underwriter": "KB증권(주),IBK투자증권(주)",
   "kind_id": "20260120000416"
- },
- {
-  "name": "우리투자제1호스팩",
-  "market": "KOSDAQ",
-  "filing_date": "2026-10-26",
-  "forecast": [
-   "2026-11-25",
-   "2026-11-26"
-  ],
-  "subscription": [
-   "2026-12-02",
-   "2026-12-03"
-  ],
-  "payment_date": "2026-12-07",
-  "offer_price": null,
-  "offer_amount_mil": null,
-  "listing_date": "2026-12-14",
-  "underwriter": "주식회사 우리투자증권",
-  "kind_id": "20260730000119"
  },
  {
   "name": "에스엔시스",

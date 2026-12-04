@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-03 18:38",
- "today": "2026-12-03",
+ "updated": "2026-12-05 01:25",
+ "today": "2026-12-05",
  "counts": {
-  "review": 45,
-  "approved": 4,
-  "offering": 17,
-  "listed": 844,
-  "withdrawn": 184
+  "review": 44,
+  "approved": 5,
+  "offering": 15,
+  "listed": 845,
+  "withdrawn": 186
  },
  "monthly": {
   "2025-01": {
@@ -399,30 +399,12 @@
    "method": "general"
   },
   {
-   "id": "C02040710",
-   "name": "우리투자제1호스팩",
+   "id": "C01013612",
+   "name": "피지티",
    "market": "KOSDAQ",
-   "type": "청약",
-   "start": "2026-12-02",
-   "end": "2026-12-03",
-   "method": "spac"
-  },
-  {
-   "id": "0231Y0",
-   "name": "신영스팩12호",
-   "market": "KOSDAQ",
-   "type": "상장",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "method": "spac"
-  },
-  {
-   "id": "C01783687",
-   "name": "이노보테라퓨틱스",
-   "market": "KOSDAQ",
-   "type": "청약",
-   "start": "2026-12-07",
-   "end": "2026-12-08",
+   "type": "수요예측",
+   "start": "2026-12-08",
+   "end": "2026-12-14",
    "method": "general"
   },
   {
@@ -516,15 +498,6 @@
    "method": "general"
   },
   {
-   "id": "C01783687",
-   "name": "이노보테라퓨틱스",
-   "market": "KOSDAQ",
-   "type": "상장",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "method": "general"
-  },
-  {
    "id": "C01044092",
    "name": "이나인페이",
    "market": "KOSDAQ",
@@ -549,6 +522,15 @@
    "type": "청약",
    "start": "2026-12-17",
    "end": "2026-12-18",
+   "method": "general"
+  },
+  {
+   "id": "C01860700",
+   "name": "인터엑스",
+   "market": "KOSDAQ",
+   "type": "상장",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
    "method": "general"
   },
   {

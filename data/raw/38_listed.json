@@ -1,5 +1,13 @@
 [
  {
+  "name": "우리투자스팩1호",
+  "no": "2354",
+  "listing_date": "2026-12-14",
+  "offer_price": 2000,
+  "open_price": null,
+  "first_close": null
+ },
+ {
   "name": "엔키화이트햇",
   "no": "2343",
   "listing_date": "2026-12-11",
@@ -13,7 +21,7 @@
   "listing_date": "2026-12-03",
   "offer_price": 2000,
   "open_price": 2400,
-  "first_close": null
+  "first_close": 1872
  },
  {
   "name": "유캐스트",
@@ -6070,13 +6078,5 @@
   "offer_price": 13000,
   "open_price": 14100,
   "first_close": 13450
- },
- {
-  "name": "에스케이스팩5호",
-  "no": "1482",
-  "listing_date": "2019-12-05",
-  "offer_price": 2000,
-  "open_price": 2010,
-  "first_close": 2010
  }
 ]
