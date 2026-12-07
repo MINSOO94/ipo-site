@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05 01:25",
- "today": "2026-12-05",
+ "updated": "2026-12-08 06:03",
+ "today": "2026-12-08",
  "counts": {
   "review": 44,
-  "approved": 5,
-  "offering": 15,
+  "approved": 6,
+  "offering": 14,
   "listed": 845,
   "withdrawn": 186
  },
@@ -408,15 +408,6 @@
    "method": "general"
   },
   {
-   "id": "C01136597",
-   "name": "마더스제약",
-   "market": "KOSDAQ",
-   "type": "청약",
-   "start": "2026-12-08",
-   "end": "2026-12-09",
-   "method": "general"
-  },
-  {
    "id": "C01706509",
    "name": "다비오",
    "market": "KOSDAQ",
@@ -480,15 +471,6 @@
    "method": "general"
   },
   {
-   "id": "C01912128",
-   "name": "(주)태석광학",
-   "market": "KOSDAQ",
-   "type": "청약",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "method": "general"
-  },
-  {
    "id": "C00208709",
    "name": "KTE",
    "market": "KOSDAQ",
@@ -516,15 +498,6 @@
    "method": "general"
   },
   {
-   "id": "C01182790",
-   "name": "범한메카텍",
-   "market": "KOSDAQ",
-   "type": "청약",
-   "start": "2026-12-17",
-   "end": "2026-12-18",
-   "method": "general"
-  },
-  {
    "id": "C01860700",
    "name": "인터엑스",
    "market": "KOSDAQ",
@@ -540,6 +513,15 @@
    "type": "상장",
    "start": "2026-12-22",
    "end": "2026-12-22",
+   "method": "general"
+  },
+  {
+   "id": "C01013612",
+   "name": "피지티",
+   "market": "KOSDAQ",
+   "type": "상장",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
    "method": "general"
   }
  ],
