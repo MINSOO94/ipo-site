@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08 06:03",
- "today": "2026-12-08",
+ "updated": "2026-12-09 04:48",
+ "today": "2026-12-09",
  "counts": {
   "review": 44,
-  "approved": 6,
+  "approved": 5,
   "offering": 14,
   "listed": 845,
-  "withdrawn": 186
+  "withdrawn": 187
  },
  "monthly": {
   "2025-01": {
@@ -390,15 +390,6 @@
  ],
  "events": [
   {
-   "id": "C01135039",
-   "name": "데스틴파워",
-   "market": "KOSDAQ",
-   "type": "수요예측",
-   "start": "2026-12-02",
-   "end": "2026-12-08",
-   "method": "general"
-  },
-  {
    "id": "C01013612",
    "name": "피지티",
    "market": "KOSDAQ",
@@ -480,20 +471,20 @@
    "method": "general"
   },
   {
-   "id": "C01044092",
-   "name": "이나인페이",
-   "market": "KOSDAQ",
-   "type": "청약",
-   "start": "2026-12-16",
-   "end": "2026-12-17",
-   "method": "general"
-  },
-  {
    "id": "C01013612",
    "name": "피지티",
    "market": "KOSDAQ",
    "type": "청약",
    "start": "2026-12-17",
+   "end": "2026-12-18",
+   "method": "general"
+  },
+  {
+   "id": "C01706509",
+   "name": "다비오",
+   "market": "KOSDAQ",
+   "type": "상장",
+   "start": "2026-12-18",
    "end": "2026-12-18",
    "method": "general"
   },

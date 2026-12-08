@@ -1,5 +1,21 @@
 [
  {
+  "name": "인터엑스",
+  "no": "2353",
+  "listing_date": "2026-12-21",
+  "offer_price": 8000,
+  "open_price": null,
+  "first_close": null
+ },
+ {
+  "name": "다비오",
+  "no": "2358",
+  "listing_date": "2026-12-18",
+  "offer_price": 10000,
+  "open_price": null,
+  "first_close": null
+ },
+ {
   "name": "우리투자스팩1호",
   "no": "2354",
   "listing_date": "2026-12-14",
@@ -6062,21 +6078,5 @@
   "offer_price": 4500,
   "open_price": 8170,
   "first_close": 6110
- },
- {
-  "name": "IBKS스팩12호",
-  "no": "1483",
-  "listing_date": "2019-12-09",
-  "offer_price": 2000,
-  "open_price": 2040,
-  "first_close": 2050
- },
- {
-  "name": "리메드",
-  "no": "1485",
-  "listing_date": "2019-12-06",
-  "offer_price": 13000,
-  "open_price": 14100,
-  "first_close": 13450
  }
 ]
