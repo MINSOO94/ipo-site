@@ -855,6 +855,25 @@
   "kind_id": "20260311000003"
  },
  {
+  "name": "다비오",
+  "market": "KOSDAQ",
+  "filing_date": "2026-09-15",
+  "forecast": [
+   "2026-11-30",
+   "2026-12-04"
+  ],
+  "subscription": [
+   "2026-12-09",
+   "2026-12-10"
+  ],
+  "payment_date": "2026-12-14",
+  "offer_price": 10000,
+  "offer_amount_mil": 8500,
+  "listing_date": "2026-12-18",
+  "underwriter": "대신증권(주)",
+  "kind_id": "20260130000233"
+ },
+ {
   "name": "테라뷰",
   "market": "KOSDAQ",
   "filing_date": "2025-10-14",
