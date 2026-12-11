@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10 07:47",
- "today": "2026-12-10",
+ "updated": "2026-12-11 09:40",
+ "today": "2026-12-11",
  "counts": {
   "review": 44,
   "approved": 5,
-  "offering": 14,
+  "offering": 13,
   "listed": 845,
-  "withdrawn": 187
+  "withdrawn": 188
  },
  "monthly": {
   "2025-01": {
@@ -399,25 +399,7 @@
    "method": "general"
   },
   {
-   "id": "C01706509",
-   "name": "다비오",
-   "market": "KOSDAQ",
-   "type": "청약",
-   "start": "2026-12-09",
-   "end": "2026-12-10",
-   "method": "general"
-  },
-  {
-   "id": "C01860700",
-   "name": "인터엑스",
-   "market": "KOSDAQ",
-   "type": "청약",
-   "start": "2026-12-09",
-   "end": "2026-12-10",
-   "method": "general"
-  },
-  {
-   "id": "C01795859",
+   "id": "0091L0",
    "name": "엔키화이트햇",
    "market": "KOSDAQ",
    "type": "상장",
@@ -455,15 +437,6 @@
   {
    "id": "C01950720",
    "name": "제논",
-   "market": "KOSDAQ",
-   "type": "청약",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "method": "general"
-  },
-  {
-   "id": "C00208709",
-   "name": "KTE",
    "market": "KOSDAQ",
    "type": "청약",
    "start": "2026-12-14",

@@ -1,5 +1,19 @@
 [
  {
+  "name": "데스틴파워",
+  "no": "2356",
+  "forecast_date": "2026-12-02",
+  "band": [
+   8000,
+   11000
+  ],
+  "offer_price": 6000,
+  "offer_amount_mil": 12000,
+  "inst_competition": 217.02,
+  "lockup_pct": 1.85,
+  "underwriter": "한국투자증권"
+ },
+ {
   "name": "인터엑스",
   "no": "2353",
   "forecast_date": "2026-11-30",
@@ -10624,19 +10638,5 @@
   "inst_competition": null,
   "lockup_pct": null,
   "underwriter": "아이비케이투자증권"
- },
- {
-  "name": "태웅로직스",
-  "no": "1481",
-  "forecast_date": "2019-11-21",
-  "band": [
-   3700,
-   4500
-  ],
-  "offer_price": 4500,
-  "offer_amount_mil": 18500,
-  "inst_competition": 1024.98,
-  "lockup_pct": 2.53,
-  "underwriter": "아이비케이투자증권,BNK투자증권"
  }
 ]

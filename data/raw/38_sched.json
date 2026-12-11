@@ -121,7 +121,7 @@
   "no": "2356",
   "sub_start": "2026-12-11",
   "sub_end": "2026-12-14",
-  "offer_price": null,
+  "offer_price": 6000,
   "band": [
    8000,
    11000
@@ -139,7 +139,7 @@
    10000,
    13000
   ],
-  "sub_competition": null,
+  "sub_competition": 1.6,
   "underwriter": "한국투자증권,BNK투자증권"
  },
  {
@@ -152,7 +152,7 @@
    12300,
    16600
   ],
-  "sub_competition": null,
+  "sub_competition": 5.22,
   "underwriter": "대신증권"
  },
  {

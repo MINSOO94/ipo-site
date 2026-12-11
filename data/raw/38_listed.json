@@ -1,5 +1,13 @@
 [
  {
+  "name": "데스틴파워",
+  "no": "2356",
+  "listing_date": "2026-12-22",
+  "offer_price": 6000,
+  "open_price": null,
+  "first_close": null
+ },
+ {
   "name": "인터엑스",
   "no": "2353",
   "listing_date": "2026-12-21",
@@ -28,7 +36,7 @@
   "no": "2343",
   "listing_date": "2026-12-11",
   "offer_price": 16500,
-  "open_price": null,
+  "open_price": 40150,
   "first_close": null
  },
  {
@@ -6070,13 +6078,5 @@
   "offer_price": 9000,
   "open_price": 8500,
   "first_close": 9000
- },
- {
-  "name": "태웅로직스",
-  "no": "1481",
-  "listing_date": "2019-12-10",
-  "offer_price": 4500,
-  "open_price": 8170,
-  "first_close": 6110
  }
 ]
