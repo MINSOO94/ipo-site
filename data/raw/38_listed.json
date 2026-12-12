@@ -1,5 +1,13 @@
 [
  {
+  "name": "엠디에스코리아",
+  "no": "2362",
+  "listing_date": "2026-12-23",
+  "offer_price": 11500,
+  "open_price": null,
+  "first_close": null
+ },
+ {
   "name": "데스틴파워",
   "no": "2356",
   "listing_date": "2026-12-22",
@@ -37,7 +45,7 @@
   "listing_date": "2026-12-11",
   "offer_price": 16500,
   "open_price": 40150,
-  "first_close": null
+  "first_close": 56000
  },
  {
   "name": "신영스팩12호",
@@ -6070,13 +6078,5 @@
   "offer_price": 12000,
   "open_price": 14950,
   "first_close": 16700
- },
- {
-  "name": "제이엘케이인스펙션",
-  "no": "1486",
-  "listing_date": "2019-12-11",
-  "offer_price": 9000,
-  "open_price": 8500,
-  "first_close": 9000
  }
 ]

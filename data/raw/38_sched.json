@@ -82,7 +82,7 @@
   "no": "2341",
   "sub_start": "2026-12-14",
   "sub_end": "2026-12-15",
-  "offer_price": null,
+  "offer_price": 8000,
   "band": [
    9700,
    12200
@@ -95,26 +95,13 @@
   "no": "2362",
   "sub_start": "2026-12-14",
   "sub_end": "2026-12-15",
-  "offer_price": null,
+  "offer_price": 11500,
   "band": [
    9500,
    11500
   ],
   "sub_competition": null,
   "underwriter": "미래에셋증권"
- },
- {
-  "name": "KTE",
-  "no": "2355",
-  "sub_start": "2026-12-14",
-  "sub_end": "2026-12-15",
-  "offer_price": null,
-  "band": [
-   19000,
-   23000
-  ],
-  "sub_competition": null,
-  "underwriter": "NH투자증권"
  },
  {
   "name": "데스틴파워",
@@ -10138,5 +10125,18 @@
   ],
   "sub_competition": 580.5,
   "underwriter": "한국투자증권,BNK투자증권"
+ },
+ {
+  "name": "티움바이오",
+  "no": "1470",
+  "sub_start": "2019-11-11",
+  "sub_end": "2019-11-12",
+  "offer_price": 12000,
+  "band": [
+   16000,
+   20000
+  ],
+  "sub_competition": 5.3,
+  "underwriter": "키움증권,삼성증권"
  }
 ]

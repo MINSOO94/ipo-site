@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11 09:40",
- "today": "2026-12-11",
+ "updated": "2026-12-12 09:52",
+ "today": "2026-12-12",
  "counts": {
   "review": 44,
   "approved": 5,
-  "offering": 13,
-  "listed": 845,
-  "withdrawn": 188
+  "offering": 12,
+  "listed": 846,
+  "withdrawn": 187
  },
  "monthly": {
   "2025-01": {
@@ -103,7 +103,7 @@
   },
   "2026-12": {
    "KOSPI": 0,
-   "KOSDAQ": 0
+   "KOSDAQ": 1
   }
  },
  "quarterly": [
@@ -379,9 +379,9 @@
   },
   {
    "q": "2026Q4",
-   "n": 21,
-   "inst_comp": 763.4,
-   "top_ratio": 0.714,
+   "n": 22,
+   "inst_comp": 771.1,
+   "top_ratio": 0.727,
    "d1_avg": 0.1221,
    "d1_med": -0.1636,
    "m3_win": null,
@@ -389,24 +389,6 @@
   }
  ],
  "events": [
-  {
-   "id": "C01013612",
-   "name": "피지티",
-   "market": "KOSDAQ",
-   "type": "수요예측",
-   "start": "2026-12-08",
-   "end": "2026-12-14",
-   "method": "general"
-  },
-  {
-   "id": "0091L0",
-   "name": "엔키화이트햇",
-   "market": "KOSDAQ",
-   "type": "상장",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "method": "general"
-  },
   {
    "id": "C01135039",
    "name": "데스틴파워",
@@ -480,12 +462,12 @@
    "method": "general"
   },
   {
-   "id": "C01013612",
-   "name": "피지티",
+   "id": "C00566418",
+   "name": "엠디에스코리아",
    "market": "KOSDAQ",
    "type": "상장",
-   "start": "2026-12-29",
-   "end": "2026-12-29",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
    "method": "general"
   }
  ],
