@@ -9,7 +9,7 @@
   ],
   "offer_price": 8000,
   "offer_amount_mil": 14080,
-  "inst_competition": null,
+  "inst_competition": 65.52,
   "lockup_pct": null,
   "underwriter": "삼성증권"
  },
@@ -23,7 +23,7 @@
   ],
   "offer_price": 11500,
   "offer_amount_mil": 25875,
-  "inst_competition": null,
+  "inst_competition": 879.92,
   "lockup_pct": 1.07,
   "underwriter": "미래에셋증권"
  },

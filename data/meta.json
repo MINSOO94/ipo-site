@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12 09:52",
- "today": "2026-12-12",
+ "updated": "2026-12-15 13:05",
+ "today": "2026-12-15",
  "counts": {
-  "review": 44,
+  "review": 46,
   "approved": 5,
-  "offering": 12,
-  "listed": 846,
-  "withdrawn": 187
+  "offering": 11,
+  "listed": 847,
+  "withdrawn": 186
  },
  "monthly": {
   "2025-01": {
@@ -382,31 +382,13 @@
    "n": 22,
    "inst_comp": 771.1,
    "top_ratio": 0.727,
-   "d1_avg": 0.1221,
-   "d1_med": -0.1636,
+   "d1_avg": 0.2229,
+   "d1_med": 0.0614,
    "m3_win": null,
    "temp": "냉각"
   }
  ],
  "events": [
-  {
-   "id": "C01135039",
-   "name": "데스틴파워",
-   "market": "KOSDAQ",
-   "type": "청약",
-   "start": "2026-12-11",
-   "end": "2026-12-14",
-   "method": "general"
-  },
-  {
-   "id": "C02040710",
-   "name": "우리투자제1호스팩",
-   "market": "KOSDAQ",
-   "type": "상장",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "method": "spac"
-  },
   {
    "id": "C00566418",
    "name": "엠디에스코리아",
@@ -468,6 +450,24 @@
    "type": "상장",
    "start": "2026-12-23",
    "end": "2026-12-23",
+   "method": "general"
+  },
+  {
+   "id": "C01950720",
+   "name": "제논",
+   "market": "KOSDAQ",
+   "type": "상장",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "method": "general"
+  },
+  {
+   "id": "C01013612",
+   "name": "피지티",
+   "market": "KOSDAQ",
+   "type": "상장",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
    "method": "general"
   }
  ],

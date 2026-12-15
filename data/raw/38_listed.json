@@ -1,5 +1,13 @@
 [
  {
+  "name": "제논",
+  "no": "2341",
+  "listing_date": "2026-12-24",
+  "offer_price": 8000,
+  "open_price": null,
+  "first_close": null
+ },
+ {
   "name": "엠디에스코리아",
   "no": "2362",
   "listing_date": "2026-12-23",
@@ -36,8 +44,8 @@
   "no": "2354",
   "listing_date": "2026-12-14",
   "offer_price": 2000,
-  "open_price": null,
-  "first_close": null
+  "open_price": 2315,
+  "first_close": 1852
  },
  {
   "name": "엔키화이트햇",
@@ -6070,13 +6078,5 @@
   "offer_price": 2000,
   "open_price": 2005,
   "first_close": 2000
- },
- {
-  "name": "신테카바이오",
-  "no": "1489",
-  "listing_date": "2019-12-17",
-  "offer_price": 12000,
-  "open_price": 14950,
-  "first_close": 16700
  }
 ]

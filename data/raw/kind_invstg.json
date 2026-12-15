@@ -11615,7 +11615,7 @@
   "list_type": "신규상장",
   "apply_date": "2026-08-10",
   "result_date": "2026-10-06",
-  "result": "심사승인",
+  "result": "상장승인",
   "underwriter": "주식회사 우리투자증권",
   "kind_id": "20260730000119"
  },
@@ -11748,6 +11748,16 @@
   "result": "청구서접수",
   "underwriter": "엔에이치투자증권(주)",
   "kind_id": "20260731000079"
+ },
+ {
+  "name": "메를로랩",
+  "market": "KOSDAQ",
+  "list_type": "신규상장",
+  "apply_date": "2026-12-10",
+  "result_date": null,
+  "result": "청구서접수",
+  "underwriter": "신한투자증권 주식회사",
+  "kind_id": "20251125000312"
  },
  {
   "name": "엑티브온",
@@ -12098,5 +12108,15 @@
   "result": "청구서접수",
   "underwriter": "키움증권(주)",
   "kind_id": "20260727000195"
+ },
+ {
+  "name": "피알지에스앤텍",
+  "market": "KOSDAQ",
+  "list_type": "신규상장",
+  "apply_date": "2026-12-11",
+  "result_date": null,
+  "result": "청구서접수",
+  "underwriter": "신한투자증권 주식회사,유안타증권(주)",
+  "kind_id": "20260326000236"
  }
 ]
