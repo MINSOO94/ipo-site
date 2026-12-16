@@ -570,25 +570,6 @@
   "kind_id": "20250926000682"
  },
  {
-  "name": "데스틴파워",
-  "market": "KOSDAQ",
-  "filing_date": "2026-10-28",
-  "forecast": [
-   "2026-12-02",
-   "2026-12-08"
-  ],
-  "subscription": [
-   "2026-12-11",
-   "2026-12-14"
-  ],
-  "payment_date": "2026-12-16",
-  "offer_price": null,
-  "offer_amount_mil": null,
-  "listing_date": "2026-12-22",
-  "underwriter": "한국투자증권(주)",
-  "kind_id": "20260330000617"
- },
- {
   "name": "KB제32호스팩",
   "market": "KOSDAQ",
   "filing_date": "2025-05-26",
@@ -1102,6 +1083,25 @@
   "kind_id": "20260127000301"
  },
  {
+  "name": "데스틴파워",
+  "market": "KOSDAQ",
+  "filing_date": "2026-10-28",
+  "forecast": [
+   "2026-12-02",
+   "2026-12-08"
+  ],
+  "subscription": [
+   "2026-12-11",
+   "2026-12-14"
+  ],
+  "payment_date": "2026-12-16",
+  "offer_price": 6000,
+  "offer_amount_mil": 12000,
+  "listing_date": "2026-12-22",
+  "underwriter": "한국투자증권(주)",
+  "kind_id": "20260330000617"
+ },
+ {
   "name": "한화플러스제5호스팩",
   "market": "KOSDAQ",
   "filing_date": "2025-02-07",
@@ -1347,6 +1347,25 @@
   "listing_date": "2026-10-30",
   "underwriter": "한화투자증권(주)",
   "kind_id": "20260609000114"
+ },
+ {
+  "name": "엠디에스코리아",
+  "market": "KOSDAQ",
+  "filing_date": "2026-11-17",
+  "forecast": [
+   "2026-12-03",
+   "2026-12-09"
+  ],
+  "subscription": [
+   "2026-12-14",
+   "2026-12-15"
+  ],
+  "payment_date": "2026-12-17",
+  "offer_price": 11500,
+  "offer_amount_mil": 25875,
+  "listing_date": "2026-12-23",
+  "underwriter": "미래에셋증권 주식회사",
+  "kind_id": "20260127000763"
  },
  {
   "name": "신한제17호스팩",
@@ -2487,25 +2506,6 @@
   "listing_date": "2025-07-28",
   "underwriter": "엔에이치투자증권(주)",
   "kind_id": "20241129000242"
- },
- {
-  "name": "엠디에스코리아",
-  "market": "KOSDAQ",
-  "filing_date": "2026-11-17",
-  "forecast": [
-   "2026-12-03",
-   "2026-12-09"
-  ],
-  "subscription": [
-   "2026-12-14",
-   "2026-12-15"
-  ],
-  "payment_date": "2026-12-17",
-  "offer_price": null,
-  "offer_amount_mil": null,
-  "listing_date": "2026-12-23",
-  "underwriter": "미래에셋증권 주식회사",
-  "kind_id": "20260127000763"
  },
  {
   "name": "에이치엘지노믹스",

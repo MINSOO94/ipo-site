@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15 13:05",
- "today": "2026-12-15",
+ "updated": "2026-12-16 12:13",
+ "today": "2026-12-16",
  "counts": {
   "review": 46,
   "approved": 5,
-  "offering": 11,
+  "offering": 12,
   "listed": 847,
-  "withdrawn": 186
+  "withdrawn": 185
  },
  "monthly": {
   "2025-01": {
@@ -389,24 +389,6 @@
   }
  ],
  "events": [
-  {
-   "id": "C00566418",
-   "name": "엠디에스코리아",
-   "market": "KOSDAQ",
-   "type": "청약",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "method": "general"
-  },
-  {
-   "id": "C01950720",
-   "name": "제논",
-   "market": "KOSDAQ",
-   "type": "청약",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "method": "general"
-  },
   {
    "id": "C01013612",
    "name": "피지티",
