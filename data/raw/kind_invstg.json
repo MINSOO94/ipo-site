@@ -11325,7 +11325,7 @@
   "list_type": "신규상장",
   "apply_date": "2026-05-28",
   "result_date": "2026-08-28",
-  "result": "심사승인",
+  "result": "상장승인",
   "underwriter": "대신증권(주)",
   "kind_id": "20260130000233"
  },
@@ -11648,6 +11648,16 @@
   "result": "심사승인",
   "underwriter": "주식회사 카카오페이증권",
   "kind_id": "20261026000317"
+ },
+ {
+  "name": "키움히어로제3호기업인수목적",
+  "market": "KOSDAQ",
+  "list_type": "신규상장",
+  "apply_date": "2026-12-16",
+  "result_date": null,
+  "result": "청구서접수",
+  "underwriter": "키움증권(주)",
+  "kind_id": "20261201000094"
  },
  {
   "name": "키노톤",

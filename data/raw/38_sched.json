@@ -1,5 +1,18 @@
 [
  {
+  "name": "피지티",
+  "no": "2363",
+  "sub_start": "2027-01-26",
+  "sub_end": "2027-01-27",
+  "offer_price": null,
+  "band": [
+   15000,
+   18000
+  ],
+  "sub_competition": null,
+  "underwriter": "한국투자증권,유안타증권"
+ },
+ {
   "name": "범한메카텍(구.두산메카텍)",
   "no": "2364",
   "sub_start": "2027-01-25",
@@ -76,19 +89,6 @@
   ],
   "sub_competition": null,
   "underwriter": "BNK투자증권"
- },
- {
-  "name": "피지티",
-  "no": "2363",
-  "sub_start": "2026-12-17",
-  "sub_end": "2026-12-18",
-  "offer_price": null,
-  "band": [
-   18000,
-   20000
-  ],
-  "sub_competition": null,
-  "underwriter": "한국투자증권,유안타증권"
  },
  {
   "name": "제논",
