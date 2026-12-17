@@ -2812,6 +2812,25 @@
   "kind_id": "20260106000356"
  },
  {
+  "name": "제논",
+  "market": "KOSDAQ",
+  "filing_date": "2026-10-07",
+  "forecast": [
+   "2026-12-03",
+   "2026-12-09"
+  ],
+  "subscription": [
+   "2026-12-14",
+   "2026-12-15"
+  ],
+  "payment_date": "2026-12-17",
+  "offer_price": 8000,
+  "offer_amount_mil": 14080,
+  "listing_date": "2026-12-24",
+  "underwriter": "삼성증권(주)",
+  "kind_id": "20260121000230"
+ },
+ {
   "name": "엘에스스팩1호",
   "market": "KOSDAQ",
   "filing_date": "2025-06-11",

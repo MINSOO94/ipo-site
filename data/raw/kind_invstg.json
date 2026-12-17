@@ -11125,7 +11125,7 @@
   "list_type": "신규상장",
   "apply_date": "2026-05-29",
   "result_date": "2026-10-15",
-  "result": "심사승인",
+  "result": "상장승인",
   "underwriter": "한국투자증권(주)",
   "kind_id": "20260127000301"
  },
@@ -11188,6 +11188,16 @@
   "result": "심사철회",
   "underwriter": "엔에이치투자증권(주)",
   "kind_id": "20260128000271"
+ },
+ {
+  "name": "비앤비코리아",
+  "market": "KOSDAQ",
+  "list_type": "신규상장",
+  "apply_date": "2026-05-21",
+  "result_date": "2026-12-17",
+  "result": "심사승인",
+  "underwriter": "미래에셋증권 주식회사",
+  "kind_id": "20260128000281"
  },
  {
   "name": "티앤이코리아",
@@ -11688,16 +11698,6 @@
   "result": "청구서접수",
   "underwriter": "한국투자증권(주)",
   "kind_id": "20260729000756"
- },
- {
-  "name": "비앤비코리아",
-  "market": "KOSDAQ",
-  "list_type": "신규상장",
-  "apply_date": "2026-05-21",
-  "result_date": null,
-  "result": "청구서접수",
-  "underwriter": "미래에셋증권 주식회사",
-  "kind_id": "20260128000281"
  },
  {
   "name": "동승",
