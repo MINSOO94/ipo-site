@@ -11475,7 +11475,7 @@
   "list_type": "신규상장",
   "apply_date": "2026-07-30",
   "result_date": "2026-10-12",
-  "result": "심사승인",
+  "result": "상장승인",
   "underwriter": "한국투자증권(주)",
   "kind_id": "20260330000617"
  },
@@ -11680,6 +11680,16 @@
   "kind_id": "20260127000306"
  },
  {
+  "name": "덕산일렉테라",
+  "market": "KOSDAQ",
+  "list_type": "신규상장",
+  "apply_date": "2026-12-18",
+  "result_date": null,
+  "result": "청구서접수",
+  "underwriter": "엔에이치투자증권(주),한국투자증권(주)",
+  "kind_id": "20260728000132"
+ },
+ {
   "name": "무신사",
   "market": "KOSPI",
   "list_type": "신규상장",
@@ -11845,7 +11855,7 @@
   "list_type": "신규상장",
   "apply_date": "2026-06-23",
   "result_date": null,
-  "result": "청구서접수",
+  "result": "심사승인",
   "underwriter": "엔에이치투자증권(주)",
   "kind_id": "20260324000130"
  },

@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17 23:39",
- "today": "2026-12-17",
+ "updated": "2026-12-18 23:25",
+ "today": "2026-12-18",
  "counts": {
   "review": 46,
-  "approved": 6,
-  "offering": 12,
-  "listed": 847,
+  "approved": 7,
+  "offering": 11,
+  "listed": 848,
   "withdrawn": 185
  },
  "monthly": {
@@ -103,7 +103,7 @@
   },
   "2026-12": {
    "KOSPI": 0,
-   "KOSDAQ": 1
+   "KOSDAQ": 2
   }
  },
  "quarterly": [
@@ -379,10 +379,10 @@
   },
   {
    "q": "2026Q4",
-   "n": 22,
-   "inst_comp": 771.1,
-   "top_ratio": 0.727,
-   "d1_avg": 0.2229,
+   "n": 23,
+   "inst_comp": 740.8,
+   "top_ratio": 0.696,
+   "d1_avg": 0.2926,
    "d1_med": 0.0614,
    "m3_win": null,
    "temp": "냉각"
@@ -399,7 +399,7 @@
    "method": "general"
   },
   {
-   "id": "C01706509",
+   "id": "0012G0",
    "name": "다비오",
    "market": "KOSDAQ",
    "type": "상장",

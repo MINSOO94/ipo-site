@@ -11840,6 +11840,22 @@
   "code": "332190"
  },
  {
+  "name": "다비오",
+  "market": "KOSDAQ",
+  "listing_date": "2026-12-18",
+  "list_type": "신규상장",
+  "security": "주권",
+  "industry": "소프트웨어 개발 및 공급업",
+  "country": "대한민국",
+  "underwriter": "대신증권(주)",
+  "par": 100,
+  "offer_price": 10000,
+  "offer_amount": 8500000,
+  "product": "다출처 데이터 융합 기반 AI데이터 인텔리전스 플랫폼",
+  "listed_shares": 8401071,
+  "code": "0012G0"
+ },
+ {
   "name": "해드림에너지",
   "market": "KONEX",
   "listing_date": "2026-12-14",
