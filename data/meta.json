@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 23:25",
- "today": "2026-12-18",
+ "updated": "2026-12-22 02:14",
+ "today": "2026-12-22",
  "counts": {
   "review": 46,
   "approved": 7,
@@ -374,7 +374,7 @@
    "top_ratio": 0.688,
    "d1_avg": 0.4692,
    "d1_med": 0.1527,
-   "m3_win": 0.091,
+   "m3_win": 0.083,
    "temp": "보통"
   },
   {
@@ -389,33 +389,6 @@
   }
  ],
  "events": [
-  {
-   "id": "C01013612",
-   "name": "피지티",
-   "market": "KOSDAQ",
-   "type": "청약",
-   "start": "2026-12-17",
-   "end": "2026-12-18",
-   "method": "general"
-  },
-  {
-   "id": "0012G0",
-   "name": "다비오",
-   "market": "KOSDAQ",
-   "type": "상장",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "method": "general"
-  },
-  {
-   "id": "C01860700",
-   "name": "인터엑스",
-   "market": "KOSDAQ",
-   "type": "상장",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "method": "general"
-  },
   {
    "id": "C01135039",
    "name": "데스틴파워",
@@ -451,12 +424,30 @@
    "start": "2026-12-29",
    "end": "2026-12-29",
    "method": "general"
+  },
+  {
+   "id": "C01077540",
+   "name": "씨아이에스케미칼",
+   "market": "KOSDAQ",
+   "type": "수요예측",
+   "start": "2027-01-11",
+   "end": "2027-01-15",
+   "method": "general"
+  },
+  {
+   "id": "C02057525",
+   "name": "비엔케이제4호기업인수목적",
+   "market": "KOSDAQ",
+   "type": "청약",
+   "start": "2027-01-11",
+   "end": "2027-01-12",
+   "method": "spac"
   }
  ],
  "backtest": {
-  "n": 108,
-  "brier": 0.2273,
-  "acc": 0.667,
-  "base": 0.602
+  "n": 106,
+  "brier": 0.2261,
+  "acc": 0.679,
+  "base": 0.585
  }
 }
