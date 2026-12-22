@@ -1,5 +1,18 @@
 [
  {
+  "name": "바이다",
+  "no": "2367",
+  "sub_start": "2027-02-02",
+  "sub_end": "2027-02-03",
+  "offer_price": null,
+  "band": [
+   7000,
+   9000
+  ],
+  "sub_competition": null,
+  "underwriter": "NH투자증권"
+ },
+ {
   "name": "피지티",
   "no": "2363",
   "sub_start": "2027-01-26",
@@ -10125,18 +10138,5 @@
   ],
   "sub_competition": 22.31,
   "underwriter": "대신증권"
- },
- {
-  "name": "센트랄모텍 (유가)",
-  "no": "1477",
-  "sub_start": "2019-11-13",
-  "sub_end": "2019-11-14",
-  "offer_price": 6000,
-  "band": [
-   5000,
-   6000
-  ],
-  "sub_competition": 580.5,
-  "underwriter": "한국투자증권,BNK투자증권"
  }
 ]

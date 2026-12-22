@@ -11045,7 +11045,7 @@
   "list_type": "신규상장",
   "apply_date": "2026-07-23",
   "result_date": "2026-09-21",
-  "result": "심사승인",
+  "result": "상장승인",
   "underwriter": "삼성증권(주)",
   "kind_id": "20260121000230"
  },
@@ -11155,7 +11155,7 @@
   "list_type": "신규상장",
   "apply_date": "2026-07-03",
   "result_date": "2026-11-12",
-  "result": "심사승인",
+  "result": "상장승인",
   "underwriter": "미래에셋증권 주식회사",
   "kind_id": "20260127000763"
  },
@@ -11428,6 +11428,16 @@
   "result": "상장승인",
   "underwriter": "유진투자증권(주)",
   "kind_id": "20260318000614"
+ },
+ {
+  "name": "바이다",
+  "market": "KOSDAQ",
+  "list_type": "신규상장",
+  "apply_date": "2026-06-23",
+  "result_date": "2026-12-17",
+  "result": "심사승인",
+  "underwriter": "엔에이치투자증권(주)",
+  "kind_id": "20260324000130"
  },
  {
   "name": "아델",
@@ -11850,16 +11860,6 @@
   "kind_id": "20260724000414"
  },
  {
-  "name": "바이다",
-  "market": "KOSDAQ",
-  "list_type": "신규상장",
-  "apply_date": "2026-06-23",
-  "result_date": null,
-  "result": "심사승인",
-  "underwriter": "엔에이치투자증권(주)",
-  "kind_id": "20260324000130"
- },
- {
   "name": "더에스엠씨",
   "market": "KOSDAQ",
   "list_type": "신규상장",
@@ -12008,6 +12008,16 @@
   "result": "청구서접수",
   "underwriter": "삼성증권(주)",
   "kind_id": "20260720000710"
+ },
+ {
+  "name": "제이더블유엠티",
+  "market": "KOSDAQ",
+  "list_type": "신규상장",
+  "apply_date": "2026-12-22",
+  "result_date": null,
+  "result": "청구서접수",
+  "underwriter": "미래에셋증권 주식회사",
+  "kind_id": "20260929000137"
  },
  {
   "name": "클러쉬",
