@@ -11290,6 +11290,16 @@
   "kind_id": "20260130000186"
  },
  {
+  "name": "소노인터내셔널",
+  "market": "KOSPI",
+  "list_type": "신규상장",
+  "apply_date": "2026-06-26",
+  "result_date": "2026-12-23",
+  "result": "심사승인",
+  "underwriter": "대신증권(주),미래에셋증권 주식회사",
+  "kind_id": "20260130000216"
+ },
+ {
   "name": "에이엘로봇",
   "market": "KOSDAQ",
   "list_type": "신규상장",
@@ -11918,16 +11928,6 @@
   "result": "청구서접수",
   "underwriter": "엔에이치투자증권(주)",
   "kind_id": "20260820000587"
- },
- {
-  "name": "소노인터내셔널",
-  "market": "KOSPI",
-  "list_type": "신규상장",
-  "apply_date": "2026-06-26",
-  "result_date": null,
-  "result": "청구서접수",
-  "underwriter": "대신증권(주),미래에셋증권 주식회사",
-  "kind_id": "20260130000216"
  },
  {
   "name": "노바셀테크놀로지",

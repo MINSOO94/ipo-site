@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23 00:21",
- "today": "2026-12-23",
+ "updated": "2026-12-24 00:13",
+ "today": "2026-12-24",
  "counts": {
-  "review": 47,
-  "approved": 6,
-  "offering": 9,
-  "listed": 851,
+  "review": 46,
+  "approved": 7,
+  "offering": 8,
+  "listed": 852,
   "withdrawn": 185
  },
  "monthly": {
@@ -103,7 +103,7 @@
   },
   "2026-12": {
    "KOSPI": 0,
-   "KOSDAQ": 5
+   "KOSDAQ": 6
   }
  },
  "quarterly": [
@@ -374,32 +374,23 @@
    "top_ratio": 0.688,
    "d1_avg": 0.4692,
    "d1_med": 0.1527,
-   "m3_win": 0.083,
+   "m3_win": 0.143,
    "temp": "보통"
   },
   {
    "q": "2026Q4",
-   "n": 26,
-   "inst_comp": 700.7,
-   "top_ratio": 0.654,
-   "d1_avg": 0.3104,
-   "d1_med": 0.1094,
+   "n": 27,
+   "inst_comp": 677.2,
+   "top_ratio": 0.63,
+   "d1_avg": 0.3091,
+   "d1_med": 0.2647,
    "m3_win": null,
-   "temp": "냉각"
+   "temp": "보통"
   }
  ],
  "events": [
   {
-   "id": "0159M0",
-   "name": "엠디에스코리아",
-   "market": "KOSDAQ",
-   "type": "상장",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "method": "general"
-  },
-  {
-   "id": "C01950720",
+   "id": "0158J0",
    "name": "제논",
    "market": "KOSDAQ",
    "type": "상장",
@@ -445,9 +436,9 @@
   }
  ],
  "backtest": {
-  "n": 106,
-  "brier": 0.2261,
-  "acc": 0.679,
-  "base": 0.585
+  "n": 108,
+  "brier": 0.2235,
+  "acc": 0.685,
+  "base": 0.583
  }
 }

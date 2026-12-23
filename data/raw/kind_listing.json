@@ -11840,6 +11840,22 @@
   "code": "332190"
  },
  {
+  "name": "제논",
+  "market": "KOSDAQ",
+  "listing_date": "2026-12-24",
+  "list_type": "신규상장",
+  "security": "주권",
+  "industry": "소프트웨어 개발 및 공급업",
+  "country": "대한민국",
+  "underwriter": "삼성증권(주)",
+  "par": 500,
+  "offer_price": 8000,
+  "offer_amount": 14080000,
+  "product": "AI 통합 플랫폼 GenOS, AI 컨설팅",
+  "listed_shares": 13896900,
+  "code": "0158J0"
+ },
+ {
   "name": "엠디에스코리아",
   "market": "KOSDAQ",
   "listing_date": "2026-12-23",
