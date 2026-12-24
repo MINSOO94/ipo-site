@@ -52,6 +52,19 @@
   "underwriter": "KB증권"
  },
  {
+  "name": "비앤비코리아",
+  "no": "2368",
+  "sub_start": "2027-01-21",
+  "sub_end": "2027-01-22",
+  "offer_price": null,
+  "band": [
+   60000,
+   70000
+  ],
+  "sub_competition": null,
+  "underwriter": "미래에셋증권"
+ },
+ {
   "name": "이나인페이",
   "no": "2361",
   "sub_start": "2027-01-19",
@@ -10125,18 +10138,5 @@
   ],
   "sub_competition": 317.62,
   "underwriter": "NH투자증권,키움증권,하나금융투자,한국투자증권"
- },
- {
-  "name": "노터스",
-  "no": "1476",
-  "sub_start": "2019-11-14",
-  "sub_end": "2019-11-15",
-  "offer_price": 20000,
-  "band": [
-   17000,
-   20000
-  ],
-  "sub_competition": 22.31,
-  "underwriter": "대신증권"
  }
 ]

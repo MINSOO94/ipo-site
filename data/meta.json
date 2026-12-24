@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24 00:13",
- "today": "2026-12-24",
+ "updated": "2026-12-25 00:09",
+ "today": "2026-12-25",
  "counts": {
   "review": 46,
-  "approved": 7,
-  "offering": 8,
+  "approved": 5,
+  "offering": 9,
   "listed": 852,
-  "withdrawn": 185
+  "withdrawn": 186
  },
  "monthly": {
   "2025-01": {
@@ -374,7 +374,7 @@
    "top_ratio": 0.688,
    "d1_avg": 0.4692,
    "d1_med": 0.1527,
-   "m3_win": 0.143,
+   "m3_win": 0.133,
    "temp": "보통"
   },
   {
@@ -382,22 +382,13 @@
    "n": 27,
    "inst_comp": 677.2,
    "top_ratio": 0.63,
-   "d1_avg": 0.3091,
+   "d1_avg": 0.3664,
    "d1_med": 0.2647,
    "m3_win": null,
    "temp": "보통"
   }
  ],
  "events": [
-  {
-   "id": "0158J0",
-   "name": "제논",
-   "market": "KOSDAQ",
-   "type": "상장",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "method": "general"
-  },
   {
    "id": "C01013612",
    "name": "피지티",
@@ -437,7 +428,7 @@
  ],
  "backtest": {
   "n": 108,
-  "brier": 0.2235,
+  "brier": 0.2241,
   "acc": 0.685,
   "base": 0.583
  }
