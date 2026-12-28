@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26 00:12",
- "today": "2026-12-26",
+ "updated": "2026-12-29 03:11",
+ "today": "2026-12-29",
  "counts": {
   "review": 46,
   "approved": 5,
@@ -384,7 +384,7 @@
    "top_ratio": 0.63,
    "d1_avg": 0.3664,
    "d1_med": 0.2647,
-   "m3_win": null,
+   "m3_win": 0.0,
    "temp": "보통"
   }
  ],
@@ -424,11 +424,29 @@
    "start": "2027-01-13",
    "end": "2027-01-14",
    "method": "general"
+  },
+  {
+   "id": "C01912128",
+   "name": "(주)태석광학",
+   "market": "KOSDAQ",
+   "type": "청약",
+   "start": "2027-01-18",
+   "end": "2027-01-19",
+   "method": "general"
+  },
+  {
+   "id": "C01044092",
+   "name": "이나인페이",
+   "market": "KOSDAQ",
+   "type": "청약",
+   "start": "2027-01-19",
+   "end": "2027-01-20",
+   "method": "general"
   }
  ],
  "backtest": {
   "n": 108,
-  "brier": 0.2241,
+  "brier": 0.2279,
   "acc": 0.685,
   "base": 0.583
  }

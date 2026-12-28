@@ -11840,6 +11840,22 @@
   "code": "332190"
  },
  {
+  "name": "칼선",
+  "market": "KONEX",
+  "listing_date": "2026-12-29",
+  "list_type": "신규상장",
+  "security": "주권",
+  "industry": "전구 및 조명장치 제조업",
+  "country": "대한민국",
+  "underwriter": "아이비케이투자증권(주)",
+  "par": 5000,
+  "offer_price": null,
+  "offer_amount": null,
+  "product": "항공등화 특수조명, BIPV",
+  "listed_shares": 170000,
+  "code": "0271H0"
+ },
+ {
   "name": "제논",
   "market": "KOSDAQ",
   "listing_date": "2026-12-24",
