@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 01:01",
- "today": "2026-12-30",
+ "updated": "2026-12-31 00:42",
+ "today": "2026-12-31",
  "counts": {
   "review": 46,
   "approved": 5,
@@ -432,6 +432,24 @@
    "type": "청약",
    "start": "2027-01-19",
    "end": "2027-01-20",
+   "method": "general"
+  },
+  {
+   "id": "C01077540",
+   "name": "씨아이에스케미칼",
+   "market": "KOSDAQ",
+   "type": "청약",
+   "start": "2027-01-21",
+   "end": "2027-01-22",
+   "method": "general"
+  },
+  {
+   "id": "C01076240",
+   "name": "비앤비코리아",
+   "market": "KOSDAQ",
+   "type": "청약",
+   "start": "2027-01-21",
+   "end": "2027-01-22",
    "method": "general"
   }
  ],
