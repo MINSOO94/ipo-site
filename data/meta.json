@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 00:42",
- "today": "2026-12-31",
+ "updated": "2027-01-01 00:47",
+ "today": "2027-01-01",
  "counts": {
   "review": 46,
   "approved": 5,
@@ -9,10 +9,6 @@
   "withdrawn": 186
  },
  "monthly": {
-  "2025-01": {
-   "KOSPI": 0,
-   "KOSDAQ": 4
-  },
   "2025-02": {
    "KOSPI": 1,
    "KOSDAQ": 10
@@ -104,6 +100,10 @@
   "2026-12": {
    "KOSPI": 0,
    "KOSDAQ": 6
+  },
+  "2027-01": {
+   "KOSPI": 0,
+   "KOSDAQ": 0
   }
  },
  "quarterly": [
