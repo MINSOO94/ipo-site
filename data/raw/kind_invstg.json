@@ -10840,6 +10840,16 @@
   "kind_id": "20241126000138"
  },
  {
+  "name": "엑티브온",
+  "market": "KOSDAQ",
+  "list_type": "스팩 소멸합병",
+  "apply_date": "2026-09-10",
+  "result_date": "2026-12-29",
+  "result": "심사승인",
+  "underwriter": "키움증권(주)",
+  "kind_id": "20230125000190"
+ },
+ {
   "name": "파워큐브세미",
   "market": "KOSDAQ",
   "list_type": "신규상장",
@@ -11028,6 +11038,16 @@
   "result": "심사승인",
   "underwriter": "IBK투자증권(주)",
   "kind_id": "20260114000323"
+ },
+ {
+  "name": "삼홍아크튜리온",
+  "market": "KOSDAQ",
+  "list_type": "신규상장",
+  "apply_date": "2026-05-28",
+  "result_date": "2026-12-29",
+  "result": "심사철회",
+  "underwriter": "삼성증권(주),미래에셋증권 주식회사",
+  "kind_id": "20260120000349"
  },
  {
   "name": "에이치엘지노믹스",
@@ -11800,16 +11820,6 @@
   "kind_id": "20251125000312"
  },
  {
-  "name": "엑티브온",
-  "market": "KOSDAQ",
-  "list_type": "스팩 소멸합병",
-  "apply_date": "2026-09-10",
-  "result_date": null,
-  "result": "청구서접수",
-  "underwriter": "키움증권(주)",
-  "kind_id": "20230125000190"
- },
- {
   "name": "뱅크샐러드",
   "market": "KOSDAQ",
   "list_type": "신규상장",
@@ -11935,7 +11945,7 @@
   "list_type": "신규상장",
   "apply_date": "2026-09-17",
   "result_date": null,
-  "result": "청구서접수",
+  "result": "심사철회",
   "underwriter": "키움증권(주)",
   "kind_id": "20260527000562"
  },
@@ -11958,16 +11968,6 @@
   "result": "청구서접수",
   "underwriter": "미래에셋증권 주식회사,하나증권주식회사",
   "kind_id": "20260128000276"
- },
- {
-  "name": "삼홍아크튜리온",
-  "market": "KOSDAQ",
-  "list_type": "신규상장",
-  "apply_date": "2026-05-28",
-  "result_date": null,
-  "result": "청구서접수",
-  "underwriter": "삼성증권(주),미래에셋증권 주식회사",
-  "kind_id": "20260120000349"
  },
  {
   "name": "큐로드",
